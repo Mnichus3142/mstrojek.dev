@@ -14,7 +14,7 @@
 
 <div
     aria-hidden="true"
-    class="mist pointer-events-none absolute inset-0 overflow-hidden"
+    class="mist pointer-events-none absolute inset-x-0 top-0 h-lvh w-full overflow-hidden"
     style:--color1={color1}
     style:--color2={color2}
     style:--color3={color3}

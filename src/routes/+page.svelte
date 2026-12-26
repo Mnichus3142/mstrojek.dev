@@ -1,5 +1,7 @@
 <script lang="ts">
     import Background from "#lib/components/background.svelte";
+    import IdCard from "#lib/components/id-card.svelte";
+    import ScrollHint from "#lib/components/scroll-hint.svelte";
     import Sector from "#lib/components/sector.svelte";
 </script>
 
@@ -19,26 +21,28 @@
             color3="#D8F8E7"
             color4="#E6E9F0"
         />
-        <div class="relative z-10">
-            <h1 class="text-4xl font-bold text-primary">Work in progress</h1>
-            <p class="mt-4 text-lg text-secondary">
-                This site is currently under construction.
-            </p>
+        <div
+            class="relative z-10 flex w-full max-w-6xl flex-col items-center justify-center gap-8 md:flex-row md:items-center md:justify-between md:gap-12"
+        >
+            <div class="max-w-xl text-center md:text-left">
+                <h1
+                    class="text-4xl font-open text-primary md:text-6xl text-center"
+                >
+                    Hi, I'm Michał, your future employee
+                </h1>
+                <h2
+                    class="mt-4 md:text-2xl text-center text-secondary font-nunito"
+                >
+                    You can find all the information about me on this page
+                </h2>
+            </div>
+            <IdCard />
         </div>
+        <ScrollHint />
     </Sector>
-    <Sector>
-        <Background
-            color1="#D8F8E7"
-            color2="#B9D8FF"
-            color3="#D8C5FF"
-            color4="#E6E9F0"
-        />
+    <Sector id="about">
         <div class="relative z-10">
-            <h2 class="text-3xl font-bold text-primary">About this site</h2>
-            <p class="mt-4 text-lg text-secondary">
-                This site is a personal portfolio and blog for Michus3142. It is
-                built with SvelteKit and TailwindCSS.
-            </p>
+            <h2 class="text-3xl font-bold text-primary">About me</h2>
         </div>
     </Sector>
 </main>
