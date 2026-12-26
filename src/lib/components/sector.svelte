@@ -1,13 +1,15 @@
 <script lang="ts">
     import type { Snippet } from "svelte";
 
-    let { children, bgcolor }: { children?: Snippet; bgcolor: String } =
-        $props();
+    let { children }: { children?: Snippet } = $props();
 </script>
 
 <div
-    style="background-color: {bgcolor}"
-    class="flex h-dvh w-full snap-start snap-always flex-col items-center justify-center"
+    class="relative flex h-dvh w-full snap-start snap-always flex-col items-center justify-center overflow-hidden"
 >
-    {@render children?.()}
+    <div
+        class="relative isolate z-10 flex h-full w-full flex-col items-center justify-center px-6 text-center"
+    >
+        {@render children?.()}
+    </div>
 </div>
