@@ -15,6 +15,12 @@ export type EducationItem = {
     period: string;
     degree: string;
     specialization: string;
+    thesis: {
+        title: string;
+        period: string;
+        summary: string;
+        technologies: string;
+    };
 };
 
 export const experience: ExperienceItem[] = [
@@ -52,4 +58,12 @@ export const education: EducationItem = {
     period: "2023 – present",
     degree: "Bachelor of Science in Computer Science",
     specialization: "Software Engineering",
+    thesis: {
+        title: "Vineyard and Winery Management System",
+        period: "In Progress",
+        summary:
+            "Designing and implementing a system supporting production planning, inventory management, and fermentation process monitoring",
+        technologies:
+            "TypeScript, Spring Boot, Java, JWT, PostgreSQL, Docker, Svelte, Tailwind",
+    },
 };

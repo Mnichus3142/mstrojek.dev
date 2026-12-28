@@ -85,6 +85,23 @@
             <p class="mt-0.5 font-nunito text-[0.75rem] leading-snug text-secondary md:mt-1 md:text-base">
                 Specialization: {education.specialization}
             </p>
+            <div class="experience-thesis mt-2 md:mt-4">
+                <div class="flex items-start justify-between gap-2">
+                    <h4 class="experience-role min-w-0 font-open text-[0.8rem] font-semibold leading-tight text-primary md:text-base">
+                        Engineering thesis
+                    </h4>
+                    {@render periodBadge(education.thesis.period)}
+                </div>
+                <p class="mt-1 font-open text-[0.75rem] font-semibold leading-snug text-primary md:text-base">
+                    {education.thesis.title}
+                </p>
+                <p class="mt-0.5 font-nunito text-[0.75rem] leading-snug text-secondary md:mt-1 md:text-base md:leading-relaxed">
+                    {education.thesis.summary}
+                </p>
+                <p class="mt-0.5 font-nunito text-[0.75rem] leading-snug text-secondary md:mt-1 md:text-base md:leading-relaxed">
+                    Technologies: {education.thesis.technologies}
+                </p>
+            </div>
         </article>
     </section>
 </div>
