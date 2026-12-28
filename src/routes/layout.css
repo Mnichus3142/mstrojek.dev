@@ -6,8 +6,85 @@
 	--color-primary: #2e354c;
 	--color-secondary: #4a5270;
 	--color-mist: #e6e9f0;
+	--color-card: #f4f6fa;
+	--color-lilac: #d8c5ff;
+	--color-lilac-soft: #e6d8ff;
 
-    --font-open: 'Open Sans', sans-serif;
+	--font-open: 'Open Sans', sans-serif;
     --font-nunito: 'Nunito', sans-serif;
+
+    --tracking-brand: 0.22em;
+
+    --animate-bob: bob 1.8s ease-in-out infinite;
+
+    @keyframes bob {
+        0%,
+        100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(8px);
+        }
+    }
+}
+
+.id-card-bar {
+	background: linear-gradient(135deg, var(--color-lilac-soft), var(--color-lilac));
+}
+
+.id-barcode {
+	background: repeating-linear-gradient(
+		90deg,
+		var(--color-secondary) 0 2px,
+		transparent 2px 4px,
+		var(--color-secondary) 4px 5px,
+		transparent 5px 8px,
+		var(--color-primary) 8px 11px,
+		transparent 11px 13px
+	);
+}
+
+@media (max-height: 40rem) {
+	.hero-stack h1 {
+		font-size: 1.75rem;
+		line-height: 1.15;
+	}
+
+	.hero-stack h2 {
+		margin-top: 0.5rem;
+		font-size: 0.95rem;
+		line-height: 1.3;
+	}
+
+	.id-card-bar {
+		padding-top: 0.5rem;
+		padding-bottom: 0.65rem;
+	}
+
+	.id-card-body {
+		padding-top: 0.75rem;
+		padding-bottom: 0.75rem;
+	}
+
+	.id-card-photo {
+		margin-top: 0.5rem;
+		height: 4.25rem;
+		width: 4.25rem;
+	}
+
+	.id-card-name {
+		margin-top: 0.5rem;
+		font-size: 1.125rem;
+	}
+
+	.id-card-meta {
+		margin-top: 0.65rem;
+		padding-top: 0.5rem;
+	}
+
+	.id-barcode {
+		margin-top: 0.65rem;
+		height: 1.5rem;
+	}
 }
 

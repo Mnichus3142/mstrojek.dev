@@ -22,7 +22,7 @@
             color4="#E6E9F0"
         />
         <div
-            class="relative z-10 flex w-full max-w-6xl flex-col items-center justify-center gap-8 md:flex-row md:items-center md:justify-between md:gap-12"
+            class="hero-stack relative z-10 flex w-full max-w-6xl flex-col items-center justify-center gap-4 md:flex-row md:items-center md:justify-between md:gap-12"
         >
             <div class="max-w-xl text-center md:text-left">
                 <h1

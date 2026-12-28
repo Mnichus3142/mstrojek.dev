@@ -3,7 +3,7 @@
 >
     <a
         href="#about"
-        class="scroll-hint pointer-events-auto flex h-11 w-11 items-center justify-center rounded-full text-primary"
+        class="pointer-events-auto flex h-11 w-11 animate-bob items-center justify-center rounded-full text-primary motion-reduce:animate-none"
         aria-label="Scroll to the next section"
     >
         <svg
@@ -17,25 +17,3 @@
         </svg>
     </a>
 </div>
-
-<style>
-    .scroll-hint {
-        animation: bob 1.8s ease-in-out infinite;
-    }
-
-    @keyframes bob {
-        0%,
-        100% {
-            transform: translateY(0);
-        }
-        50% {
-            transform: translateY(8px);
-        }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-        .scroll-hint {
-            animation: none;
-        }
-    }
-</style>
