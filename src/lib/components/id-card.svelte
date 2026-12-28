@@ -3,6 +3,18 @@
 
     const email = "michal.strojek@protonmail.com";
     const tooltipId = "id-card-email-tooltip";
+    const profiles = [
+        {
+            label: "GitHub",
+            href: "https://github.com/Mnichus3142",
+            text: "github.com/Mnichus3142",
+        },
+        {
+            label: "LinkedIn",
+            href: "https://linkedin.com/in/strojekm",
+            text: "linkedin.com/in/strojekm",
+        },
+    ];
 
     let copied = $state(false);
     let resetTimer: ReturnType<typeof setTimeout> | undefined;
@@ -131,6 +143,21 @@
                     </span>
                 </dd>
             </div>
+            {#each profiles as profile (profile.label)}
+                <div class="flex items-baseline justify-between gap-2">
+                    <dt class="shrink-0 tracking-wide text-secondary uppercase">
+                        {profile.label}
+                    </dt>
+                    <dd class="min-w-0 text-right font-semibold">
+                        <a
+                            href={profile.href}
+                            class="cursor-pointer whitespace-nowrap"
+                        >
+                            {profile.text}
+                        </a>
+                    </dd>
+                </div>
+            {/each}
         </dl>
 
         <p class="sr-only" aria-live="polite">{copied ? "Email copied" : ""}</p>
