@@ -7,6 +7,12 @@
     import ScrollHint from "#lib/components/scroll-hint.svelte";
     import Sector from "#lib/components/sector.svelte";
 
+    const title = "Michał Strojek";
+    const description =
+        "Personal website of Michał Strojek, a Computer Science student and developer. Projects, experience, education, and contact.";
+    const siteUrl = "https://mstrojek.dev/";
+    const imageUrl = "https://mstrojek.dev/profile_pic.jpeg";
+
     const languages: { name: string; icon: string }[] = [
         { name: "Go", icon: "devicon-go-original-wordmark" },
         { name: "Svelte", icon: "devicon-svelte-plain" },
@@ -26,11 +32,27 @@
 </script>
 
 <svelte:head>
-    <title>Michał Strojek</title>
-    <meta
-        name="description"
-        content="This site is currently under construction."
-    />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={siteUrl} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="mstrojek.dev" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={siteUrl} />
+    <meta property="og:image" content={imageUrl} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="400" />
+    <meta property="og:image:height" content="400" />
+    <meta property="og:image:alt" content="Michał Strojek" />
+    <meta property="og:locale" content="en_US" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={imageUrl} />
+    <meta name="twitter:image:alt" content="Michał Strojek" />
 </svelte:head>
 
 <main>
