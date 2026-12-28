@@ -2,6 +2,7 @@
     import Background from "#lib/components/background.svelte";
     import IdCard from "#lib/components/id-card.svelte";
     import LanguageIcon from "#lib/components/language-icon.svelte";
+    import ProjectCarousel from "#lib/components/project-carousel.svelte";
     import ScrollHint from "#lib/components/scroll-hint.svelte";
     import Sector from "#lib/components/sector.svelte";
 
@@ -88,5 +89,8 @@
                 </ul>
             </section>
         </div>
+    </Sector>
+    <Sector id="projects" reserveBottom={false}>
+        <ProjectCarousel />
     </Sector>
 </main>
