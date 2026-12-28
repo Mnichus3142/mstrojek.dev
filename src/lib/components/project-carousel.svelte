@@ -235,4 +235,4 @@
     </div>
 </div>
 
-<p class="sr-only" aria-live="polite">{projects[active].name}</p>
+<p class="sr-only font-nunito" aria-live="polite">{projects[active].name}</p>
