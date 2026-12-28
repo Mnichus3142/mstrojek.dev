@@ -26,7 +26,7 @@
 </script>
 
 <svelte:head>
-    <title>Work in progress</title>
+    <title>Michał Strojek</title>
     <meta
         name="description"
         content="This site is currently under construction."
