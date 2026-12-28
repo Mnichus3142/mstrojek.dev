@@ -1,6 +1,7 @@
 <script lang="ts">
     import Background from "#lib/components/background.svelte";
     import IdCard from "#lib/components/id-card.svelte";
+    import ExperienceSection from "#lib/components/experience-section.svelte";
     import LanguageIcon from "#lib/components/language-icon.svelte";
     import ProjectCarousel from "#lib/components/project-carousel.svelte";
     import ScrollHint from "#lib/components/scroll-hint.svelte";
@@ -92,5 +93,8 @@
     </Sector>
     <Sector id="projects" reserveBottom={false}>
         <ProjectCarousel />
+    </Sector>
+    <Sector id="experience" reserveBottom={false}>
+        <ExperienceSection />
     </Sector>
 </main>
