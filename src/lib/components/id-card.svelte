@@ -48,7 +48,7 @@
 </script>
 
 <article
-    class="relative w-full max-w-80 shrink-0 rounded-2xl border border-white bg-card font-nunito text-primary shadow-xl md:rounded-4xl lg:w-96 lg:max-w-96"
+    class="relative w-[17.5rem] max-w-full shrink-0 rounded-2xl border border-white bg-card font-nunito text-primary shadow-xl md:w-80 md:rounded-4xl lg:w-96 lg:max-w-96"
     aria-label="Employee identification card for Michał"
     {@attach () => () => {
         clearTimeout(resetTimer);
